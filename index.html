@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy New Year 2027, Prisha ❤️</title>
+  <meta name="description" content="A personalized 3D New Year 2027 wish made for Prisha (Madam Jii ❤️)." />
+  <meta property="og:title" content="Happy New Year 2027, Prisha ❤️" />
+  <meta property="og:description" content="Tap to pan around your 3D blossom world & read your 2027 wish, Madam Jii ❤️" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FDF7F9" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="error-banner" class="error-banner" role="alert" hidden>
+    <span id="error-banner-text"></span>
+    <button id="error-banner-close" type="button" aria-label="Dismiss error">&times;</button>
+  </div>
+
+  <header class="island-nav-wrap">
+    <nav class="island-nav" aria-label="Header">
+      <span class="island-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Prisha · 2027</span>
+      </span>
+      <button id="audio-toggle" type="button" class="audio-pill" aria-pressed="false" title="Toggle soft 2027 chimes">
+        <span class="audio-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="audio-label">Sound Off</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section id="world-stage" class="hero-section">
+      <div class="hero-header">
+        <h1 class="hero-title">
+          Happy New Year <em>2027</em>,<br />
+          Prisha <span class="heart-pulse" aria-hidden="true">❤️</span>
+        </h1>
+        <p class="hero-subtitle">
+          For my Madam Jii — drag to pan 360°, tap the gifts, or tap the sky for fireworks.
+        </p>
+      </div>
+
+      <div class="doppelrand-shell phone-stage-shell">
+        <div class="doppelrand-core phone-stage-core">
+          <div class="stage-topbar">
+            <span class="stage-hint-label">Drag to Pan · Pinch to Zoom</span>
+            <div class="stage-controls-mini">
+              <button id="btn-zoom-in" type="button" class="icon-mini-btn" aria-label="Zoom in">+</button>
+              <button id="btn-zoom-out" type="button" class="icon-mini-btn" aria-label="Zoom out">&minus;</button>
+              <button id="btn-reset-cam" type="button" class="text-mini-btn">Reset</button>
+            </div>
+          </div>
+
+          <div id="canvas-wrap" class="canvas-wrap">
+            <canvas id="world-canvas" aria-label="Interactive 3D New Year 2027 world for Prisha"></canvas>
+            <canvas id="fallback-canvas" class="fallback-canvas" hidden></canvas>
+
+            <div id="stage-toast" class="stage-toast" aria-live="polite" hidden>
+              <p id="stage-toast-msg"></p>
+            </div>
+          </div>
+
+          <div class="stage-dock">
+            <button id="btn-fireworks" type="button" class="btn-island btn-primary">
+              <span>Fireworks</span>
+              <span class="btn-icon-pill" aria-hidden="true">✦</span>
+            </button>
+            <button id="btn-wave" type="button" class="btn-island btn-secondary">
+              <span>Wave &amp; Sparkle</span>
+              <span class="btn-icon-pill" aria-hidden="true">♡</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simple, Short 1-Page Heartfelt Wish Card -->
+      <article class="doppelrand-shell wish-card-shell">
+        <div class="doppelrand-core wish-card-core">
+          <h2 class="wish-title">For My Madam Jii ❤️</h2>
+          <p class="wish-prose">
+            May 2027 wrap every single day of yours in calm sunshine, loud laughter, and every dream you quietly carry.
+            No matter how busy the year gets, my favourite place in the universe will always be right beside your smile.
+          </p>
+          <p class="wish-signoff">Yours Forever ❤️</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
